@@ -12,8 +12,7 @@ electrónico informando del éxito o del fracaso de la operación.
 En todo caso, los datos permanecerán en todo caso a disponibilidad
 del usuario y no se recogen con ninguna finalidad. 
 
-## Esta aplicación se entrega gratuitamente con el propósito de que
-## sea útil
+## Esta aplicación se entrega gratuitamente con el propósito de que sea útil
 
 Esta aplicación se entrega "como está", **sin garantía de ningún
 tipo**. Se ofrece con la esperanza de que sea util a terceras

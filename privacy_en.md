@@ -10,8 +10,7 @@ reporting the sucess or failure of the operation.
 In every case, the data will remain with the user and 
 they are never gathered. 
 
-## This application is given with the purpose of it might 
-## be useful
+## This application is given with the purpose of it might be useful
 
 This application is send "as is", **without any garanty**. 
 It is give with the expectancy that it will useful to third
